@@ -1,0 +1,27 @@
+{
+  "workers": {
+    "01002012921": {
+      "name": "abdo",
+      "phone": "01002012921",
+      "email": "",
+      "messenger": "",
+      "createdAt": "2026-12-16T17:25:14.146Z"
+    }
+  },
+  "companies": {},
+  "jobs": [],
+  "applications": [],
+  "notifications": [
+    {
+      "id": "N-mxqei97q",
+      "toPhone": "01154093079",
+      "title": "👷 موظف جديد سجل في المنصة",
+      "body": "تمت إضافة موظف جديد: abdo — 01002012921",
+      "date": "2026-12-16T17:25:14.150Z",
+      "read": false
+    }
+  ],
+  "messages": [],
+  "chats": [],
+  "adRequests": []
+}
